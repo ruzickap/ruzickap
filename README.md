@@ -27,6 +27,3 @@
 - [Amazon EKS with Envoy Gateway deployed using Argo CD](https://ruzickap.github.io/posts/amazon-eks-envoy-gateway-argocd/)
 - [Bootstrap EKS Auto Mode Cluster with ACK and kro using Kind](https://ruzickap.github.io/posts/bootstrap-eks-auto-mode-bootstrap-ack-kro-velero/)
 <!-- BLOG-POST-LIST:END -->
-
-<!-- https://ossinsight.io/analyze/ruzickap -->
-[![Dashboard stats of @ruzickap](https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=1434387&image_size=auto&color_scheme=dark)](https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=1434387)
